@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Processing System</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <style>
+        body {
+            background-color: #f8f9fa;
+            color: #343a40;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container { 
+            padding: 50px 20px;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 600;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        p.lead {
+            font-size: 1.2rem;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .btn-lg {
+            width: 100%;
+            margin: 10px 0;
+            font-weight: 500;
+        }
+
+        #animated-text {
+            font-size: 1rem;
+            font-weight: 500;
+            text-align: center;
+            margin: 30px 0;
+            color: #6c757d;
+        }
+
+        .animation-container {
+            display: none; /* Hidden for professional design */
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            color: #6c757d;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Resume Processing System</h1>
+        <p class="lead">Choose an option to proceed:</p>
+        <a href="{{ url_for('resume') }}" class="btn btn-primary btn-lg">Resume Parser</a>
+        <a href="{{ url_for('matchresume') }}" class="btn btn-success btn-lg">Resume Matcher</a>
+        <p id="animated-text"></p>
+    </div>
+
+    <footer>
+        &copy; 2025 Resume Processing System. All rights reserved.
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            new Typed("#animated-text", {
+                strings: ["Easily parse resumes.", "Find accurate job matches.", "Simplify your hiring process."],
+                typeSpeed: 40,
+                backSpeed: 20,
+                loop: true
+            });
+        });
+    </script>
+</body>
+</html>
